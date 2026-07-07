@@ -1,4 +1,5 @@
-                                                               # Accident Insights Dashboard 
+ <h1 align="center">Accident Insights Dashboard</h1>                                               
+
 
 ## Project Overview
 
