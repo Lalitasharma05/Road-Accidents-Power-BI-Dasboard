@@ -17,3 +17,5 @@ This Objective of this project is to analyze road accident data and built an int
 - The majority of accidents happened during **daylight**, accounting for nearly **74%** of all casualties.
 - **Single carriageways** were identified as the road type with the highest number of casualties.
 - The dashboard includes interactive filters for **Road Surface** and **Weather Conditions**, allowing users to explore accident trends under different scenarios.
+  
+ ![Dashboard Preview](road_dashboard.png)
