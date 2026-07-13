@@ -5,6 +5,12 @@
 
 This Objective of this project is to analyze road accident data and built an intercative Power Bi Dashboard.
 
+## Data Source
+Road accident dataset containing casualty and accident records across vehicle types, locations, road conditions, and weather conditions.
+
+## Tools & Skills Used
+Power BI | DAX | Power Query | Data Cleaning | Data Modeling | Interactive Dashboards | Data Visualization
+
 ## Insights Derived from the Dashboard
 
 - The total number of casualties has decreased by **11.9%** compared to the previous year, indicating an overall improvement in road safety.
@@ -17,5 +23,10 @@ This Objective of this project is to analyze road accident data and built an int
 - The majority of accidents happened during **daylight**, accounting for nearly **74%** of all casualties.
 - **Single carriageways** were identified as the road type with the highest number of casualties.
 - The dashboard includes interactive filters for **Road Surface** and **Weather Conditions**, allowing users to explore accident trends under different scenarios.
+
+## Business Impact
+The consistent year-on-year decline in fatal and serious casualties suggests recent road safety measures are having a measurable effect. However, the concentration of accidents during daylight hours and in urban areas highlights where targeted interventions, such as traffic management or awareness campaigns  could deliver the greatest additional impact. The interactive filters allow stakeholders to drill into specific conditions (e.g., wet roads, poor weather) to prioritize resource allocation.
+
+
   
  ![Dashboard Preview](road_dashboard.png)
